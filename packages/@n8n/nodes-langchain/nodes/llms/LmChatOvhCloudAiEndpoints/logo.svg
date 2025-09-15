@@ -1,0 +1,10 @@
+<svg width="216" height="216" viewBox="0 0 216 216" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#ovhcloud)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M196.795 56.6719C205.444 71.4204 210 88.0395 210 104.916C210 127.469 201.888 149.385 186.998 167H130.767L148.072 138.06H125.181L152.164 93.0983H175.186L196.795 56.7211L196.795 56.6719ZM85.7668 167H28.4429C13.2845 149.46 5.00262 127.504 5 104.852C5 87.8805 9.66455 71.1819 18.5092 56.4295L55.6895 117.502L96.6774 50H156.988L85.7948 166.951L85.7668 167Z" fill="#000E9C"/>
+</g>
+<defs>
+<clipPath id="ovhcloud">
+<rect width="205" height="117" fill="white" transform="translate(5 50)"/>
+</clipPath>
+</defs>
+</svg>
